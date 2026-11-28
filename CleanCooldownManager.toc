@@ -1,8 +1,8 @@
-## Interface: 120007, 120100
+## Interface: 16001, 120105, 120107
 ## Title: Clean Cooldown Manager
 ## Notes: Just some tweaks to clean up the Blizzard Cooldown Manager look and feel until they do them.
 ## Author: Periago - Dalaran
-## Version: 1.1.10
+## Version: 1.1.11
 ## IconTexture: Interface\Icons\inv_ring_oribos_01_copper
 ## X-Curse-Project-ID: 1386210
 ## X-WoWI-ID: 
